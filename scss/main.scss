@@ -1,0 +1,40 @@
+@import "variables";
+@import "styles";
+@import "servicios";
+@import "estudios";
+@import "vacunas";
+
+@font-face{
+    src: url(../fonts/CapricaSansPersonalUse.ttf);
+    font-family: "Caprica Sans";
+}   
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    //font-family: "Typo Round";
+    color:black;
+}
+
+
+html,body{
+    scroll-behavior:smooth;
+}
+
+body::-webkit-scrollbar{
+    width: 15px;
+    
+}
+body::-webkit-scrollbar-thumb{
+    background: $color-negro;
+    height: 150px;
+}
+body::-webkit-scrollbar-thumb:hover{
+    cursor: pointer;
+}
+
+
+
+
